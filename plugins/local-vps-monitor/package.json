@@ -1,0 +1,49 @@
+{
+  "name": "local-vps-monitor",
+  "version": "0.6.1",
+  "private": true,
+  "type": "module",
+  "main": "lib/index.js",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.4.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "节点监控",
+      "en": "Node monitor"
+    },
+    "icon": "server",
+    "contributes": {
+      "panels": [
+        {
+          "id": "vps-panel",
+          "title": {
+            "zh": "节点状态",
+            "en": "Node status"
+          },
+          "icon": "server",
+          "placement": [
+            "plugin"
+          ]
+        },
+        {
+          "id": "daily-panel",
+          "title": {
+            "zh": "每日汇总",
+            "en": "Daily summary"
+          },
+          "icon": "chart",
+          "placement": [
+            "plugin"
+          ]
+        }
+      ]
+    }
+  }
+}

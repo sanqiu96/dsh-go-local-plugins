@@ -1,0 +1,48 @@
+{
+  "name": "local-workbuddy",
+  "version": "1.2.0",
+  "private": true,
+  "type": "module",
+  "main": "lib/index.js",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.4.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "WorkBuddy",
+      "en": "WorkBuddy"
+    },
+    "icon": "wallet",
+    "wants": [],
+    "contributes": {
+      "composer.strip": [
+        {
+          "id": "credit",
+          "icon": "wallet",
+          "panel": "accounts"
+        }
+      ],
+      "panels": [
+        {
+          "id": "accounts",
+          "title": {
+            "zh": "WorkBuddy 账号",
+            "en": "WorkBuddy 账号"
+          },
+          "icon": "wallet",
+          "placement": [
+            "chat.panel",
+            "features",
+            "session.tab"
+          ]
+        }
+      ]
+    }
+  }
+}
