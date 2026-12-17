@@ -12,7 +12,7 @@
 要求：已安装并启动过一次 DSH Go（带 `dsh` 命令），Linux / proot Ubuntu 环境，root 或对该环境有写权限。
 
 ```sh
-git clone https://github.com/<GITHUB_USER>/dsh-go-local-plugins.git
+git clone https://github.com/sanqiu96/dsh-go-local-plugins.git
 cd dsh-go-local-plugins
 bash install.sh
 ```
